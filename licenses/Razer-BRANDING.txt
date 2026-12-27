@@ -1,0 +1,18 @@
+RAZER BRANDING NOTICE
+
+Razer logos and branding: Copyright (C) Razer, Inc. All rights reserved.
+Razer, the Razer wordmark, and the triple-headed snake logo are trademarks
+of Razer, Inc.
+
+This notice applies to the supplied Razer branding in assets/razer-lockup.jpg
+and assets/razer-mark.png, the generated assets/mouse.ico, and reproductions
+of that branding in the application, installer, and screenshots.
+
+These branding materials are excluded from the project's GNU GPL v3 license
+grant. Their copyright remains with Razer, Inc. This project grants no rights
+to Razer's copyrighted branding or trademarks.
+
+Razer Mouse Poller is an independent project by LordVaderCW. It is not
+affiliated with or endorsed by Razer, Inc.
+
+Razer company information: https://www.razer.com/about-razer

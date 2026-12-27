@@ -21,6 +21,7 @@ for entry in (Path(sys.base_prefix) / "tcl").rglob("license.terms"):
     target = ROOT / "licenses" / f"{entry.parent.name}-license.terms"
     shutil.copyfile(entry, target)
 
-shutil.copyfile(ROOT / "README.md", ROOT / "dist" / "README.md")
+for name in ("README.md", "LICENSE", "LICENSING.md"):
+    shutil.copyfile(ROOT / name, ROOT / "dist" / name)
 shutil.copytree(ROOT / "licenses", ROOT / "dist" / "licenses", dirs_exist_ok=True)
 print("Packaged README and dependency notices.")
